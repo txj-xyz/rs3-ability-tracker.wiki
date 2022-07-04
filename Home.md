@@ -14,4 +14,7 @@ A: It's currently disabled, however you can swap your bar to show a different st
 
 Q: I have errors when I try to save a bar or a keybind help!!
 A: You can hop over to the support discord channel here: https://discord.gg/szT55ZpvTU
+
+Q: HELP WHY ARE MY BINDS NOT SHOWING UP ON THE ABILITY WINDOW!?!?!
+A: RuneScape must be open and focused for the tracker to start working.
 ```
