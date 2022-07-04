@@ -1,9 +1,3 @@
 # How to install the tracker
-![](https://l.txj-dev.xyz/installer-gif)
-
-
-# How to Setup the tracker
-
-Here is a quick video on how to setup your binds and start the tracker.
-
-![](https://l.txj-dev.xyz/ability-tracker-help)
+The GIF below goes over a quick install, the application can be installed with one click using the `RS3-Ability-Tracker-Installer.exe` file.
+![](https://l.txj-dev.xyz/installer-gif-2)
