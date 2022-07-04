@@ -4,10 +4,12 @@
 Q: Is this program a keylogger?
 A: No, this program operates just like Discord shortcuts / keybinds.
    Meaning the program only knows how to process data in-memory from your keybind list.
-   The key events from the program are also not saved or logged anywhere as they are lost when you release the key.
+   The key events from the program are also not saved or logged anywhere as they are lost
+   when you release the key.
 
 Q: How do I enable switch-scape!!
-A: It's currently disabled, however you can swap your bar to show a different style if you please on the main window.
+A: It's currently disabled, however you can swap your bar to show a different style if you
+   please on the main window.
 
 
 Q: I have errors when I try to save a bar or a keybind help!!
