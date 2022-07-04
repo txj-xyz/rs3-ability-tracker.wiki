@@ -11,7 +11,6 @@ Q: How do I enable switch-scape!!
 A: It's currently disabled, however you can swap your bar to show a different style if you
    please on the main window.
 
-
 Q: I have errors when I try to save a bar or a keybind help!!
 A: You can hop over to the support discord channel here: https://discord.gg/szT55ZpvTU
 
