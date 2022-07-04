@@ -6,6 +6,7 @@ A: No, this program operates just like Discord shortcuts / keybinds.
    Meaning the program only knows how to process data in-memory from your keybind list.
    The key events from the program are also not saved or logged anywhere as they are lost
    when you release the key.
+(See: https://github.com/txj-xyz/rs3-ability-tracker/blob/totally-not-master/src/modules/TriggerManager.js#L67-L68 )
 
 Q: How do I enable switch-scape!!
 A: It's currently disabled, however you can swap your bar to show a different style if you
