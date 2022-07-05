@@ -6,7 +6,7 @@ The GIF below goes over a quick install of the installer based tracker, using th
 
 
 ## Zip Version
-The GIF below goes over a quick run of the installer based tracker, using the `RS3-Ability-Tracker.zip` file.
+The GIF below goes over a quick run of the installer based tracker, using the `RS3-Ability-Tracker-win32-x64.zip` file.
 
 ![](https://l.txj-dev.xyz/installater-gif-3-zip-only)
 
@@ -14,8 +14,11 @@ The GIF below goes over a quick run of the installer based tracker, using the `R
 # Mac OS (M1+ / Intel)
 ## Latest Version
 
-1. [Download the latest `rs3-ablity-tracker-arm64` or `rs3-ablity-tracker-x64` Build from here](https://github.com/txj-xyz/rs3-ability-tracker/releases/latest) and drag the application to the `Applications` folder.
+### Build Names:
+ - `RS3-Ability-Tracker-darwin-arm64` (M1+)
+ - `RS3-Ability-Tracker-darwin-x64` (Intel)
 
+1. [Download the latest MacOS Build from here](https://github.com/txj-xyz/rs3-ability-tracker/releases/latest) and drag the application to the `Applications` folder.
 2. Open Terminal (search in spotlight/launchpad if you can't find it)
 
 3. Type `xattr -dr com.apple.quarantine ` (including trailing space) and drop the app onto Terminal from the `Applications` folder you just dropped the application into. so it would look like the following<br>
