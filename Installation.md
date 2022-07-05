@@ -1,11 +1,11 @@
 # Windows 10+
-## Installer Version Instructions
+## Installer Version
 The GIF below goes over a quick install of the installer based tracker, using the `RS3-Ability-Tracker-Installer.exe` file.
 
 ![](https://l.txj-dev.xyz/installer-gif-2)
 
 
-## Zip Version Instructions
+## Zip Version
 The GIF below goes over a quick run of the installer based tracker, using the `RS3-Ability-Tracker.zip` file.
 
 ![](https://l.txj-dev.xyz/installater-gif-3-zip-only)
