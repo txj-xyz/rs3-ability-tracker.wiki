@@ -19,7 +19,8 @@ The GIF below goes over a quick run of the installer based tracker, using the `R
 2. Open Terminal (search in spotlight/launchpad if you can't find it)
 
 3. Type `xattr -dr com.apple.quarantine ` (including trailing space) and drop the app onto Terminal from the `Applications` folder you just dropped the application into. so it would look like the following<br>
-  \- `xattr -dr com.apple.quarantine /Users/yourname/Downloads/RS3-Ability-Tracker.app` Press enter.
+  \- `xattr -dr com.apple.quarantine /Users/yourname/Downloads/RS3-Ability-Tracker.app` Press enter.<br>
+![](https://l.txj-dev.xyz/installation-macos)
 
 4. If permission prompt appears, grant it in **System Preferences > Security > Accessibility**.
  - The list of permissions are:
