@@ -18,3 +18,7 @@ A: You can hop over to the support discord channel here: https://discord.gg/szT5
 Q: HELP WHY ARE MY BINDS NOT SHOWING UP ON THE ABILITY WINDOW!?!?!
 A: RuneScape must be open and focused for the tracker to start working.
 ```
+
+# How to Install
+
+[See this page for installation instructions for Windows / MacOS](https://github.com/txj-xyz/rs3-ability-tracker/wiki/Installation#mac-os-m1--intel)
