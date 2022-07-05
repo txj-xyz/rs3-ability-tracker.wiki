@@ -14,4 +14,16 @@ The GIF below goes over a quick run of the installer based tracker, using the `R
 # Mac OS (M1+ / Intel)
 ## Latest Version
 
+1. [Download the latest `rs3-ablity-tracker-arm64` or `rs3-ablity-tracker-x64` Build from here](https://github.com/txj-xyz/rs3-ability-tracker/releases/latest) and drag the application to the `Applications` folder.
+
+2. Open Terminal (search in spotlight/launchpad if you can't find it)
+
+3. Type `xattr -dr com.apple.quarantine ` (including trailing space) and drop the app onto Terminal from the `Applications` folder you just dropped the application into. so it would look like the following
+  \- `xattr -dr com.apple.quarantine /Users/yourname/Downloads/RS3-Ability-Tracker.app`. Press enter.
+
+4. If permission prompt appears, grant it in **System Preferences > Security > Accessibility**.
+ - The list of permissions are:
+   - Accessibility - for access to launch the application itself.
+5. Once all permission has been granted to the application re-open the Ability Tracker and it should open as system tray icon (top right) and as a normal window.
+
 ![](https://user-images.githubusercontent.com/7461476/177375102-a75c9e1b-1762-42b9-b9a2-519a98c374a6.png)
