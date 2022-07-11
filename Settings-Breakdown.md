@@ -1,5 +1,3 @@
-# All options explanation
-
 ### Toggle Buttons
 These buttons are used to indicate if an option is disabled or enabled.
   - Enabled: ![](https://cdn.discordapp.com/attachments/918670717753630822/996106309868990484/toggle_enabled.png)
